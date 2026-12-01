@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV Dany Pérez</title>
+  <link rel="stylesheet" href="bootstrap-4.0.0/dist/css/bootstrap.min.css">
+
+  <style>
+    :root {
+      --paper: #F2F5F7;
+      --ink: #14232E;
+      --blue: #1F4E79;
+      --amber: #F2A900;
+      --soft: #E6ECF0;
+    }
+    body { background: var(--paper); color: var(--ink); scroll-behavior: smooth; }
+    section { padding: 3.5rem 0; }
+    .bg-soft { background: var(--soft); }
+    .text-blue { color: var(--blue); }
+    .bg-ink { background: var(--ink); color: var(--paper); }
+    .btn-blue { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .btn-blue:hover { background: #173B5C; border-color: #173B5C; color: #fff; }
+    .btn-amber { background: var(--amber); border-color: var(--amber); color: var(--ink); font-weight: 600; }
+    .btn-amber:hover { background: #d99700; border-color: #d99700; }
+    .stripe { height: 10px; background: repeating-linear-gradient(-45deg, var(--amber) 0 14px, var(--ink) 14px 28px); }
+    .card { border: 1px solid #C9D3DA; border-top: 4px solid var(--amber); }
+    .skill {
+      display: inline-block; background: #fff; border: 1px solid var(--ink);
+      padding: .3rem .7rem; margin: 0 .4rem .5rem 0; font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md navbar-light sticky-top" style="background: var(--paper); border-bottom: 1px solid #C9D3DA;">
+    <div class="container">
+      <a class="navbar-brand font-weight-bold" href="#inicio">Dany Pérez</a>
+      <button class="navbar-toggler" type="button" id="btnMenu" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav ml-auto">
+          <a class="nav-link" href="#perfil">Perfil</a>
+          <a class="nav-link" href="#experiencia">Experiencia</a>
+          <a class="nav-link" href="#formacion">Formación</a>
+          <a class="nav-link" href="#habilidades">Habilidades</a>
+          <a class="nav-link" href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header id="inicio" class="py-5">
+    <div class="container py-4">
+      <p class="h5 text-blue mb-1">Estudiante | Ingeniería de Sistemas</p>
+      <h1 class="display-3 font-weight-bold">Dany Alexander Pérez Quiliche</h1>
+      <p class="lead col-lg-7 px-0">Desarrollador Full Stack</p>
+      <a href="#contacto" class="btn btn-blue btn-lg">Contactar</a>
+    </div>
+  </header>
+  <div class="stripe"></div>
+
+  <section id="perfil">
+    <div class="container">
+      <h2 class="font-weight-bold mb-4">Perfil</h2>
+      <p class="col-lg-8 px-0">
+        Estudiante del cuarto ciclo de Ingeniería de Sistemas en la Universidad Nacional de Cajamarca. Cuento con experiencia en la creación de sistemas ERP para el control de los procesos en los negocios para agilizar sus procesos. 
+        Las tecnologías que domino son React, Next.js y PostgreSQL.</p>
+    </div>
+  </section>
+
+  <section id="experiencia" class="bg-soft">
+    <div class="container">
+      <h2 class="font-weight-bold mb-4">Experiencia laboral</h2>
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="card h-100"><div class="card-body">
+            <h3 class="h5 font-weight-bold mb-0">Sistema ERP para Restaurante de Cómida Rápida</h3>
+            <p class="text-blue">Abril-2026</p>
+            <ul class="mb-0 pl-3">
+              <li><strong>Agilización de Ventas</strong></li>
+              <li><strong>Sincronización en Tiempo Real:</strong> Mediante WebSockets.</li>
+              <li><strong>Control de Inventario:</strong>Diseñé la lógica de descuento automático de insumos basado en escandallos (recetas por producto), permitiendo alertas de stock mínimo y reduciendo la merma de ingredientes.</li>
+              <li><strong>Arquitectura y Seguridad:</strong> Diseñé la lógica de descuento automático de insumos basado en escandallos (recetas por producto), permitiendo alertas de stock mínimo y reduciendo la merma de ingredientes.</li>
+            </ul>
+          </div></div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="card h-100"><div class="card-body">
+            <h3 class="h5 font-weight-bold mb-0">Sistema de Gestión Integral para Cyber</h3>
+            <p class="text-blue">Noviembre-2026</p>
+            <ul class="mb-0 pl-3">
+              <li><strong>Control según estado de PCs y periféricos:</strong> Desarrollé un dashboard en tiempo real para monitorear el estado de las PC (disponible, ocupada, mantenimiento) y auditar el inventario asignado a cada estación (teclados, mouses, auriculares, monitores), reduciendo pérdidas y fallas de hardware.</li>
+              <li><strong>Gestión de clientes y control de ingresos:</strong>• Implementé un sistema de registro y acceso de usuarios segmentados por tipo de cuenta/membresía, permitiendo el almacenamiento seguro de sus datos y agilizando la asignación de equipos en horas punta.</li>
+              <li><strong>Digitalización de facturas de proveedores:</strong> Integré un módulo de escaneo y archivo digital de facturas de compra, eliminando el archivo físico y centralizando el historial de gastos del local.</li>
+              <li><strong>Operaciones:</strong> apoyo en mantenimiento de vehículos y manejo de herramientas pesadas.</li>
+            </ul>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formacion">
+    <div class="container">
+      <h2 class="font-weight-bold mb-4">Educación y formación</h2>
+      <ul class="list-unstyled col-lg-8 px-0">
+        <li class="mb-3"><strong>Ingeniería de Sistemas (5.º ciclo)</strong><br>Universidad Nacional de Cajamarca.</li>
+        <li class="mb-3"><strong>Herramientas IT para la administración</strong><br>Excel, SQL y Cloud Computing (Lima).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="habilidades" class="bg-soft">
+    <div class="container">
+      <h2 class="font-weight-bold mb-4">Habilidades</h2>
+      <span class="skill">Trabajo en equipo</span>
+      <span class="skill">Orientado a resultados</span>
+      <span class="skill">Comunicación eficiente</span>
+      <span class="skill">Responsabilidad</span>
+      <span class="skill">Excel intermedio</span>
+      <span class="skill">Dispositivos de inventario</span>
+      <span class="skill">Sistemas POS</span>
+      <span class="skill">Español</span>
+      <span class="skill">Inglés intermedio</span>
+    </div>
+  </section>
+
+  <section id="contacto" class="bg-ink">
+    <div class="container">
+      <h2 class="font-weight-bold mb-3">Contacto</h2>
+      <a class="btn btn-amber btn-lg mr-2 mb-2" href="mailto:danyperezqa@gmail.com">danyperezqa@gmail.com</a>
+      <a class="btn btn-outline-light btn-lg mb-2" href="tel:+51969717650">969 717 650</a>
+    </div>
+  </section>
+
+  <!-- Menú móvil sin jQuery -->
+  <script>
+    document.getElementById('btnMenu').addEventListener('click', function () {
+      document.getElementById('menu').classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
